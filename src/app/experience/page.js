@@ -1,19 +1,17 @@
-'use client';
+import Experience from '@/components/Experience';
+import { Container } from '@/components/ui';
 
-import Navbar from '../../components/Navbar';
-import Footer from '../../components/Footer';
-import Experience from '../../components/Experience';
-
-const ExperiencePage = () => {
-  return (
-    <div className="min-h-screen bg-white dark:bg-gray-900">
-      <Navbar />
-      <main className="pt-16">
-        <Experience />
-      </main>
-      <Footer />
-    </div>
-  );
+export const metadata = {
+  title: 'Experience',
+  description: 'Kalpesh Vala’s professional experience at MAQ Software and The Special Character.',
+  alternates: { canonical: '/experience' },
 };
 
-export default ExperiencePage;
+export default function ExperiencePage() {
+  return (
+    <Container as="main" className="inner-page" id="main" tabIndex={-1}>
+      <header className="page-intro"><h1>Experience</h1></header>
+      <Experience heading="h2" />
+    </Container>
+  );
+}

@@ -1,6 +1,6 @@
 'use client';
 
-import { NewTabLink } from './ui';
+import { SiteLink } from './ui';
 import { useRef, useState } from 'react';
 
 export default function ContactForm({ emailLink }) {
@@ -47,7 +47,7 @@ export default function ContactForm({ emailLink }) {
       </p>
       <p className="form-feedback form-error" role="alert">
         {status === 'invalid' && 'Enter a name, valid email address, and message.'}
-        {status === 'error' && <>Your message could not be sent. Try again or <NewTabLink href={emailLink}>email me directly</NewTabLink>.</>}
+        {status === 'error' && <>Your message could not be sent. Try again or <SiteLink href={emailLink}>email me directly</SiteLink>.</>}
       </p>
     </form>
   );

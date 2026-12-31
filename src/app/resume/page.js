@@ -1,5 +1,5 @@
 import { Download } from 'lucide-react';
-import { Button, Container, NewTabLink } from '@/components/ui';
+import { Button, Container, SiteLink } from '@/components/ui';
 import { profile } from '@/data/portfolio';
 
 export const metadata = {
@@ -21,7 +21,7 @@ export default function ResumePage() {
         </div>
       </header>
       <object className="resume-preview" data={profile.resume} type="application/pdf" aria-label="Kalpesh Vala’s résumé PDF">
-        <p>Preview unavailable on this device. <NewTabLink href={profile.resume}>Open the résumé PDF</NewTabLink>.</p>
+        <p>Preview unavailable on this device. <SiteLink href={profile.resume}>Open the résumé PDF</SiteLink>.</p>
       </object>
     </Container>
   );

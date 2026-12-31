@@ -36,6 +36,7 @@ export default function RootLayout({ children }) {
       <body className={geist.variable}>
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
           <a className="skip-link" href="#main">Skip to content</a>
+          <span id="new-tab-hint" hidden>Opens in a new tab</span>
           <Navbar name={profile.name} />
           {children}
           <Footer />

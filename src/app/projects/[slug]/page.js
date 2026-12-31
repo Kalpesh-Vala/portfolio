@@ -1,7 +1,7 @@
 import { notFound } from 'next/navigation';
 import { ArrowLeft } from 'lucide-react';
 import { ProjectLinks } from '@/components/Projects';
-import { Container, Technologies, NewTabLink } from '@/components/ui';
+import { Container, Technologies, SiteLink } from '@/components/ui';
 import { projects } from '@/data/projects';
 
 const detailedProjects = projects.filter(project => project.sections);
@@ -29,7 +29,7 @@ export default async function ProjectPage({ params }) {
   return (
     <Container as="main" className="inner-page" id="main" tabIndex={-1}>
       <article className="case-study">
-        <NewTabLink href="/projects" className="action-link back-link"><ArrowLeft aria-hidden="true" size={16} /> All projects</NewTabLink>
+        <SiteLink href="/projects" className="action-link back-link"><ArrowLeft aria-hidden="true" size={16} /> All projects</SiteLink>
         <header className="page-intro">
           <p className="project-category">{project.category}</p>
           <h1>{project.title}</h1>

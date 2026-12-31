@@ -6,7 +6,7 @@ import Skills from '@/components/Skills';
 import About from '@/components/About';
 import Achievements from '@/components/Achievements';
 import Contact from '@/components/Contact';
-import { Container, Section, NewTabLink } from '@/components/ui';
+import { Container, Section, SiteLink } from '@/components/ui';
 import { projects } from '@/data/projects';
 
 export const metadata = { alternates: { canonical: '/' } };
@@ -18,7 +18,7 @@ export default function Home() {
       <Section id="experience" title="Experience"><Experience /></Section>
       <Section id="projects" title="Selected Projects">
         <Projects projects={projects.filter(project => project.featured)} />
-        <NewTabLink className="action-link archive-link" href="/projects">View all projects <ArrowRight aria-hidden="true" size={16} /></NewTabLink>
+        <SiteLink className="action-link archive-link" href="/projects">View all projects <ArrowRight aria-hidden="true" size={16} /></SiteLink>
       </Section>
       <Section id="skills" title="Technical Skills"><Skills /></Section>
       <Section id="about" title="About & Education"><About /></Section>

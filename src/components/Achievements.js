@@ -1,4 +1,4 @@
-import { NewTabLink } from './ui';
+import { SiteLink } from './ui';
 import { achievements, certifications, otherCredentials } from '@/data/portfolio';
 
 function CredentialList({ entries }) {
@@ -6,7 +6,7 @@ function CredentialList({ entries }) {
     <ul className="credential-list" role="list">
       {entries.map(({ title, detail, href }) => (
         <li key={title}>
-          {href ? <NewTabLink href={href}>{title}</NewTabLink> : <span>{title}</span>}
+          {href ? <SiteLink href={href}>{title}</SiteLink> : <span>{title}</span>}
           <span className="credential-detail">{detail}</span>
         </li>
       ))}

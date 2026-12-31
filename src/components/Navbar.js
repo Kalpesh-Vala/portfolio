@@ -4,7 +4,7 @@ import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import ThemeToggle from './ThemeToggle';
-import { Container, NewTabLink } from './ui';
+import { Container, SiteLink } from './ui';
 
 const links = [
   ['experience', 'Experience'],
@@ -60,7 +60,7 @@ export default function Navbar({ name }) {
   return (
     <header className="site-header" ref={header} onKeyDown={handleEscape}>
       <Container className="navbar">
-        <NewTabLink href="/" className="brand" onClick={() => setMenuOpen(false)}><span aria-hidden="true">KV</span>{name}</NewTabLink>
+        <SiteLink href="/" className="brand" onClick={() => setMenuOpen(false)}><span aria-hidden="true">KV</span>{name}</SiteLink>
         <div className="nav-controls">
           <button
             type="button"
@@ -82,7 +82,7 @@ export default function Navbar({ name }) {
               const href = pathname === '/' ? `#${id}` : `/#${id}`;
               return (
                 <li key={id}>
-                  <NewTabLink href={href} onClick={() => setMenuOpen(false)} aria-current={current ? 'location' : undefined}>{label}</NewTabLink>
+                  <SiteLink href={href} onClick={() => setMenuOpen(false)} aria-current={current ? 'location' : undefined}>{label}</SiteLink>
                 </li>
               );
             })}

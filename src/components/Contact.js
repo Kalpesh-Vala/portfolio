@@ -1,4 +1,4 @@
-import { NewTabLink } from './ui';
+import { SiteLink } from './ui';
 import { profile } from '@/data/portfolio';
 import { contactConfigured } from '@/lib/contact';
 import ContactForm from './ContactForm';
@@ -9,7 +9,7 @@ export default function Contact() {
 
   return (
     <div className="contact">
-      <p>For engineering opportunities or questions about my work, email me at <NewTabLink className="contact-email" href={emailLink}>{profile.email}</NewTabLink>.</p>
+      <p>For engineering opportunities or questions about my work, email me at <SiteLink className="contact-email" href={emailLink}>{profile.email}</SiteLink>.</p>
       <SocialLinks />
       {contactConfigured() && (
         <details>

@@ -1,21 +1,21 @@
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
-import { Technologies, NewTabLink } from './ui';
+import { Technologies, SiteLink } from './ui';
 
 export function ProjectLinks({ project, showDetails = false }) {
   return (
     <div className="project-links">
       {showDetails && project.sections && (
-        <NewTabLink className="action-link" href={`/projects/${project.slug}`} aria-label={`Details for ${project.title}`}>
+        <SiteLink className="action-link" href={`/projects/${project.slug}`} aria-label={`Details for ${project.title}`}>
           Details <ArrowRight aria-hidden="true" size={15} />
-        </NewTabLink>
+        </SiteLink>
       )}
-      <NewTabLink className="action-link" href={project.github} aria-label={`${project.title} on GitHub`}>
+      <SiteLink className="action-link" href={project.github} aria-label={`${project.title} on GitHub`}>
         GitHub <ArrowUpRight aria-hidden="true" size={15} />
-      </NewTabLink>
+      </SiteLink>
       {project.demo && (
-        <NewTabLink className="action-link" href={project.demo} aria-label={`${project.demoLabel} for ${project.title}`}>
+        <SiteLink className="action-link" href={project.demo} aria-label={`${project.demoLabel} for ${project.title}`}>
           {project.demoLabel} <ArrowUpRight aria-hidden="true" size={15} />
-        </NewTabLink>
+        </SiteLink>
       )}
     </div>
   );

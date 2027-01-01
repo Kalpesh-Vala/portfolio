@@ -21,12 +21,12 @@ export default function Hero() {
       <div className="portrait-frame">
         <Image
           className="portrait"
-          src="/images/portrait.webp"
+          src="/images/portrait.png"
           draggable={false}
           alt="Kalpesh Vala"
           width={240}
           height={280}
-          unoptimized
+          sizes="(max-width: 599px) 124px, clamp(195px, 20vw, 240px)"
           priority
         />
       </div>
